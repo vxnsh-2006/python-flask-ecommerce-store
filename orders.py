@@ -2,7 +2,7 @@ import json
 import sqlite3
 from contextlib import closing
 
-DB = "snapkart.db"
+DB = "shopify.db"   
 
 
 def connect():
