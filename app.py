@@ -180,7 +180,7 @@ products = [
 },
 
     "specifications": {
-        "Brand": "Marshall",
+        "Brand": "apple",
         "Driver Size": "40 mm",
         "Connectivity": "Bluetooth 5.3",
         "Battery Backup": "80 Hours",
