@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - Snap Kart</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+<div class="container mt-5" style="max-width:420px">
+<h2 class="mb-3">Log in to Snap Kart</h2>
+{% if error %}<div class="alert alert-danger">{{ error }}</div>{% endif %}
+
+<form method="POST" class="card card-body mb-3">
+<input type="hidden" name="csrf" value="{{ csrf }}">
+<h5>Mobile + OTP</h5>
+{% if otp_phone %}
+<p class="small">OTP sent to {{ otp_phone }} (demo: see your terminal)</p>
+<input class="form-control mb-2" name="otp" placeholder="6-digit OTP" inputmode="numeric" maxlength="6">
+<button class="btn btn-success mb-2" name="action" value="verify">Verify &amp; log in</button>
+<button class="btn btn-link btn-sm" name="action" value="change">Change number / resend</button>
+{% else %}
+<input class="form-control mb-2" name="phone" placeholder="Mobile number" inputmode="numeric" maxlength="10">
+<button class="btn btn-success" name="action" value="send">Send OTP</button>
+{% endif %}
+</form>
+
+<form method="POST" class="card card-body mb-3">
+<input type="hidden" name="csrf" value="{{ csrf }}">
+<h5>Email + password</h5>
+<input class="form-control mb-2" type="email" name="email" placeholder="Email" required>
+<input class="form-control mb-2" type="password" name="password" placeholder="Password" required>
+<button class="btn btn-primary mb-2" name="action" value="signin">Log in</button>
+<button class="btn btn-outline-primary" name="action" value="signup">Create account</button>
+</form>
+<a href="/">← Back to shop</a>
+</div></body></html>
