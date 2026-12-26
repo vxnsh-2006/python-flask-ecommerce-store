@@ -1,9 +1,9 @@
-# Shopify
+# ShopNest
 
 A Flask e-commerce web app with product variants, a cart, OTP/email login and order history.
 
 ## Overview
-Shopify lets users search and browse products, choose variants, manage a cart, log in, place cash-on-delivery orders and view past orders.
+ShopNest lets users search and browse products, choose variants, manage a cart, log in, place cash-on-delivery orders and view past orders.
 
 ## Problem Statement
 Build a simple online store where prices can't be tampered with from the browser and each user sees only their own orders.
